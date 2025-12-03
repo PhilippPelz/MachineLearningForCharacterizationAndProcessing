@@ -3,6 +3,7 @@ project:
 
 execute:
   freeze: auto
+  python: /home/philipp/miniforge3/envs/py4dstem/bin/python
 
 format:
   html:

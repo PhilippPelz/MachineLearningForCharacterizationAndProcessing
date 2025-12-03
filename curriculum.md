@@ -12,11 +12,11 @@
 
 → So this course should avoid crystal graphs, molecular fingerprints, DFT-level features, CALPHAD-by-ML, and instead lean heavily into processing–structure–property and experimental signals.
 
-## 🧭 Course Philosophy
+##  Course Philosophy
 
 Students should come out knowing how to connect the messy, nonlinear world of processing and characterization signals with machine learning tools. Rather than treating ML as a magical oracle, they'll treat characterization as data-generating systems with structure, noise, transformations, and physics.
 
-## 📅 Week-by-Week Curriculum (14 weeks)
+## Week-by-Week Curriculum (14 weeks)
 
 ### Unit I — Foundations: From Materials Signals to Machine Learning (Weeks 1–3)
 
@@ -141,3 +141,14 @@ Students should come out knowing how to connect the messy, nonlinear world of pr
 - Focus on explainability (CAMs, SHAP for simple models).
 - Reflect on why ML sometimes fails on materials data.
 - Wrap-up: Where ML is genuinely changing materials characterization.
+
+## Learning Outcomes
+
+Students completing this course should be able to:
+
+- Interpret materials characterization and processing data in an ML-ready way.
+- Build ML pipelines for microstructure classification, process prediction, and spectral analysis.
+- Understand the physics of image/signal formation well enough to avoid "garbage in → garbage out".
+- Evaluate uncertainty and biases in experimental ML models.
+- Combine processing and characterization data for property prediction.
+- Critically evaluate claims about ML in materials science.
